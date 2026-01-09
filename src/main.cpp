@@ -17,10 +17,10 @@ void setup() {
   }
 
   display.clearDisplay();
-  display.setTextSize(1.3);
+  display.setTextSize(2);
   display.setTextColor(1);
   display.setCursor(0, 10);
-  display.println("Jidan ganteng");
+  display.println("Hai sajidan!");
   display.display();
 }
 
